@@ -63,8 +63,8 @@ A Flutter Android AI companion app for Gujarati speakers — a 22-emotion engine
 </td>
 <td width="50%" valign="top">
 
-**☁️ YUG CLOUD**
-A personal cloud portal unifying college material, code, and auth — Next.js, Supabase, Google Drive & GitHub, built around a "Practical Mode" for lab sessions.
+**🌍 Local News Browser**
+A local-first browser experience that streams live world signals — breaking news, markets, shipping, conflict zones — onto one real-time map, so the picture updates before the headlines do. Early build.
 
 </td>
 </tr>
@@ -77,8 +77,8 @@ A full booking & records system — Node.js/Express + MySQL — that started as 
 </td>
 <td width="50%" valign="top">
 
-**🏎️ BMW Concept Site**
-A premium 3D animated concept site built with Three.js, GSAP, and React Three Fiber — motion-first web design pushed to the edge.
+**📘 AI-Ghostwritten Study Book**
+Faculty teaches OOPJ from her own hand-written notes — no textbook exists. So I fed her style into an AI agent to generate the missing chapters in her voice, not a generic textbook: same tone, same structure, exam-ready.
 
 </td>
 </tr>
@@ -93,21 +93,6 @@ A premium 3D animated concept site built with Three.js, GSAP, and React Three Fi
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=androidstudio,angular,aws,blender,bootstrap,c,cpp,csharp,cs,css,docker,dotnet,express,figma,firebase,flutter,git,github,html,ai,java,js,linux,mongodb,mysql,nextjs,nodejs,oracle,photoshop,php,postgres,python,react,rust,threejs,ts,unity,webpack&perline=13" />
-
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yugsuthar208&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yugsuthar208&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yugsuthar208&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=A78BFA&point=ffffff" width="95%" />
 
 </div>
 
@@ -139,3 +124,4 @@ A premium 3D animated concept site built with Three.js, GSAP, and React Three Fi
 <div align="center">
 <i>⭐ If any of my projects spark an idea for you, drop a star — and let's build something.</i>
 </div>
+
