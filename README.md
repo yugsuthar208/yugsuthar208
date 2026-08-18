@@ -11,7 +11,7 @@
 
 <br/>
 
-<h3>☕ Turning coffee into code · 🤖 Building with Antigravity + Claude + Gemini · 😴 AI isn't coming for jobs — it's coming for snoozers</h3>
+<h3>☕ Turning coffee into code · 😴 AI isn't coming for jobs — it's coming for snoozers</h3>
 
 </div>
 
