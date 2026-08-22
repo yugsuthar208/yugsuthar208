@@ -105,7 +105,7 @@ Faculty teaches OOPJ from her own hand-written notes — no textbook exists. So 
 <a href="https://linkedin.com/in/yugsuthar208">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://instagram.com/yugsuthar208">
+<a href="https://www.instagram.com/yug.zip?igsi=MWxsdTNma3JmcG83Ng==">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 <a href="mailto:yugsuthar208@gmail.com">
