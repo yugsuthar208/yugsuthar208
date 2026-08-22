@@ -84,7 +84,6 @@ Faculty teaches OOPJ from her own hand-written notes — no textbook exists. So 
 </tr>
 </table>
 
-> 🤝 **Looking to collaborate** on the Dental Clinic Management System — DM me if databases, backend systems, or healthcare-tech interest you.
 
 ---
 
