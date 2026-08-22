@@ -37,7 +37,7 @@ currently:   Learning Gen AI, one late-night session at a time
 
 ---
 
-### 🚀 What I'm Building
+### 🚀 What I'm Building Right now 
 
 <table>
 <tr>
