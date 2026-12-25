@@ -1,17 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Yug%20Suthar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Gujarat,%20India&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Yug%20Suthar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%26%20Local-First%20AI%20Systems%20Builder%20%7C%20Gujarat,%20India&descAlignY=58&descSize=18" width="100%" />
 
-<a href="https://yugg-jade.vercel.app/">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-yugg--jade.vercel.app-6D28D9?style=for-the-badge&labelColor=0f0c29" />
-</a>
-<a href="mailto:yugsuthar208@gmail.com">
-  <img src="https://img.shields.io/badge/📩_Email-yugsuthar208%40gmail.com-D14836?style=for-the-badge&labelColor=0f0c29" />
-</a>
+<p>
+  <a href="https://yugg-jade.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-yugg--jade.vercel.app-6D28D9?style=for-the-badge&labelColor=0f0c29" alt="Portfolio" />
+  </a>
+  <a href="mailto:yugsuthar208@gmail.com">
+    <img src="https://img.shields.io/badge/📩_Email-yugsuthar208%40gmail.com-D14836?style=for-the-badge&labelColor=0f0c29" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/yugsuthar208">
+    <img src="https://img.shields.io/badge/LinkedIn-yugsuthar208-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29" alt="LinkedIn" />
+  </a>
+</p>
 
-<br/>
-
-<h3>☕ Turning coffee into code · 😴 AI isn't coming for jobs — it's coming for snoozers</h3>
+<h3>☕ Turning coffee into local-first systems · ⚡ Shipping full-featured builds, not tiny MVPs</h3>
 
 </div>
 
@@ -21,77 +24,88 @@
 
 ```yaml
 name:        Yug Suthar
-role:        Full Stack Developer & AI Tinkerer
-education:   Diploma in IT — Government Polytechnic Gandhinagar (GTU)
+role:        AI Systems & Full-Stack Engineer
+education:   B.E. Computer Engineering — LDRP-ITR, Gandhinagar (KSV)
 location:    Gujarat, India 🇮🇳
-philosophy:  "Ship ambitious, full-featured builds — not tiny MVPs."
-currently:   Learning Gen AI, one late-night session at a time
+philosophy:  "Own your stack — local models, deterministic speed, and real verification."
+languages:   English · Hindi · Gujarati · Hinglish
 ```
 
-- 🛠️ I build **AI-powered, local-first software** — from full-stack web apps to autonomous agents.
-- 🧠 I pair with AI coding agents (**Antigravity, Claude, Gemini**) as real development collaborators, not autocomplete.
-- 🌱 Currently deep in **Generative AI** — models, agents, and where the two meet.
-- 🇮🇳 A lot of what I build is made *for* Gujarati speakers, not just translated for them.
-- 💬 Ask me anything — genuinely, whatever you're stuck on, I'm happy to talk it through.
-- ⚡ **Fun fact:** I think AI will take your job — *if you're currently in snooze mode.*
+- 🛠️ I build **local-first AI operating systems, desktop assistants, and full-stack web apps** — from native C#/.NET 10 Direct3D HUDs and Electron multi-agent runtimes to Next.js + FastAPI platforms.
+- 🧠 I treat AI coding agents (**Antigravity, Claude, Gemini**) as engineering collaborators with strict verification, tests, and architecture specs.
+- 🎙️ Focused on **ultra-low-latency voice pipelines** (WASAPI, Silero VAD, Whisper, Kokoro, Gemini Live) and **English / Hindi / Hinglish** intelligence.
+- 💬 Always happy to collaborate, review ideas, or debug tough systems problems — feel free to reach out!
 
 ---
 
-### 🚀 What I'm Building Right now 
+### 🚀 Featured Open-Source Repositories
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🦾 RAVAN**
-Personal AI operating system with whole-computer access — long-term memory, browser/desktop automation, and a modular skill/MCP ecosystem. Multilingual: English, Hindi, Gujarati, Hinglish.
+#### 👁️ [ITACHI (`open-skydive`)](https://github.com/yugsuthar208/open-skydive)
+**Local-First Windows 10/11 AI Voice &amp; Desktop Assistant**
+- Built in **C# / .NET 10** with a **Direct3D 11 + Direct2D + HLSL** cockpit (`Normal` &amp; `Sharingan` modes)
+- Runs **Gemma 4**, **Whisper `large-v3-turbo`**, **Kokoro 82M**, **Silero VAD** &amp; **Gemini Live**
+- **UIA3 + FlaUI + RapidOCR**, isolated **Playwright Edge**, **Guardian** risk gate &amp; hash-chained ledger
 
 </td>
 <td width="50%" valign="top">
 
-**🎬 SUTRADHAR**
-Standalone local AI video editor agent powered by Gemini's multimodal models — dynamic captioning, audio-video joint analysis, and a style-learning pipeline.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**💜 Partner**
-A Flutter Android AI companion app for Gujarati speakers — a 22-emotion engine and a Romanized Gujarati conversational style, fully local-first.
-
-</td>
-<td width="50%" valign="top">
-
-**🌍 Local News Browser**
-A local-first browser experience that streams live world signals — breaking news, markets, shipping, conflict zones — onto one real-time map, so the picture updates before the headlines do. Early build.
+#### 🧠 [KREO v2.0 (`KREO`)](https://github.com/yugsuthar208/KREO)
+**Local-First Multi-Agent AI Operating System**
+- Built with **Electron, TypeScript, .NET 10 UIA3, Chrome Bridge &amp; MCP v2**
+- Sub-millisecond deterministic intent routing, **Gemini Live** voice, and **LanceDB** RAG memory
+- Real verified OS, browser, and multi-agent tool orchestration
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**🦷 Dental Clinic Management System**
-A full booking & records system — Node.js/Express + MySQL — that started as a diploma project and is now growing into a desktop app. *Open to collaborators!*
+#### ⚡ [AI Skills (`ai-skills`)](https://github.com/yugsuthar208/ai-skills)
+**2,000+ Modular Skill Stacks for Coding Agents**
+- Curated, structured skills across full-stack engineering, DevOps, security, design systems &amp; QA
+- Built for local agent discovery and multi-IDE workflows
 
 </td>
 <td width="50%" valign="top">
 
-**📘 AI-Ghostwritten Study Book**
-Faculty teaches OOPJ from her own hand-written notes — no textbook exists. So I fed her style into an AI agent to generate the missing chapters in her voice, not a generic textbook: same tone, same structure, exam-ready.
+#### 🇮🇳 [Tripora Bharat (`Tripora_Bharat`)](https://github.com/yugsuthar208/Tripora_Bharat)
+**AI Travel Planner &amp; Authoritative INR Budget Engine**
+- **React 19 + Vite 8 + FastAPI + PostgreSQL/SQLite** (Vercel, Render &amp; Docker ready)
+- **33,148 Audiala POIs**, zero-repeat itinerary deduplication, Indian rail/highway/air corridors &amp; INR engine
+- *(Hackathon ML Core edition with XGBoost/LightGBM/BERT: [`odoo-x-ldce`](https://github.com/yugsuthar208/odoo-x-ldce))*
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏛️ [Campus Commons (`odoo-x-LD`)](https://github.com/yugsuthar208/odoo-x-LD)
+**Role-Aware University Governance &amp; Club Treasury**
+- **Next.js 15 + React 19 + TypeScript + Supabase RLS**
+- Multi-stage Club Leader → Faculty → Admin → Student Council funding pipeline with integer-paise immutable ledger
+
+</td>
+<td width="50%" valign="top">
+
+#### 🦷 [Dental Clinic Management (`dentist-projectt`)](https://github.com/yugsuthar208/dentist-projectt) &amp; [⏸️ YouTube Focus Pause](https://github.com/yugsuthar208/youtube-extention)
+- **Dental Clinic:** End-to-end patient registration, treatment plans, prescriptions &amp; billing (**Node.js + MySQL**)
+- **YouTube Focus Pause:** Event-driven **Manifest V3** Chrome extension that auto-pauses/resumes YouTube on tab/window focus shifts
 
 </td>
 </tr>
 </table>
 
-
 ---
 
-### 🧰 Languages & Tools
+### 🧰 Languages, Frameworks &amp; Systems
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=androidstudio,angular,aws,blender,bootstrap,c,cpp,csharp,cs,css,docker,dotnet,express,figma,firebase,flutter,git,github,html,ai,java,js,linux,mongodb,mysql,nextjs,nodejs,oracle,photoshop,php,postgres,python,react,rust,threejs,ts,unity,webpack&perline=13" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,py,cpp,c,react,nextjs,vite,tailwind,nodejs,express,fastapi,electron,flutter,postgres,mysql,mongodb,supabase,prisma,docker,git,github,linux,figma,threejs,aws&perline=14" alt="Tech Stack" />
 
 </div>
 
@@ -102,25 +116,24 @@ Faculty teaches OOPJ from her own hand-written notes — no textbook exists. So 
 <div align="center">
 
 <a href="https://linkedin.com/in/yugsuthar208">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://www.instagram.com/yug.zip?igsi=MWxsdTNma3JmcG83Ng==">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 <a href="mailto:yugsuthar208@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 <a href="https://yugg-jade.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
 
 <div align="center">
-<i>⭐ If any of my projects spark an idea for you, drop a star — and let's build something.</i>
+<i>⭐ If any of my repositories sparked an idea or helped you build faster, drop a star — let's ship something bold.</i>
 </div>
-
