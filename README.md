@@ -32,14 +32,10 @@ I’m Yug, a developer in Gujarat. I build local-first AI tools and full-stack a
 
 ## The toolkit
 
-| Desktop & voice | Web & APIs | Data & agents |
-| --- | --- | --- |
-| C#, .NET, Electron, Whisper | TypeScript, React, Next.js, Python, FastAPI | Supabase, PostgreSQL, MCP, LanceDB |
+![The toolkit. Desktop and voice: C#, .NET, Electron, Whisper. Web and APIs: TypeScript, React, Next.js, Python, FastAPI. Data and agents: Supabase, PostgreSQL, MCP, LanceDB.](./comic/toolkit.png)
 
 ## Profile snapshot
 
-| Contributions in the previous year | Repository stars | Public repositories | Longest streak |
-| :---: | :---: | :---: | :---: |
-| **91** | **9** | **9** | **4 days** |
+[![GitHub profile snapshot. 91 contributions in the previous year, 9 repository stars, 9 public repositories, and a longest streak of 4 days.](./comic/scoreboard.png)](https://github.com/yugsuthar208#js-contribution-activity)
 
 <sub>December 31, 2026 snapshot · <a href="https://github.com/yugsuthar208#js-contribution-activity">See GitHub activity</a></sub>
